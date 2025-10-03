@@ -1,0 +1,31 @@
+ div{
+        color: blue;
+    }
+    .bio{
+        color: green;
+    }
+   .highlight{         
+      color: red;
+    }
+    /* .bio.highlight {
+  color: red;
+}
+it may be used for stronger fix */
+
+#profile{
+    color: orange;
+}
+ 
+.title {
+     color: purple !important;
+ }
+
+ .btn {
+     background: yellow; 
+    }
+.btn {
+     background: black; 
+    }
+#follow {
+     background: pink; 
+    }
